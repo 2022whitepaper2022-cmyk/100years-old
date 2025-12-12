@@ -1,0 +1,1418 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>百岁高龄多重病并代谢性-呼吸性双重碱中毒病例分析</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        :root {
+            --primary: #1e40af;
+            --secondary: #64748b;
+            --accent: #dc2626;
+            --neutral: #374151;
+            --base-100: #ffffff;
+            --base-200: #f8fafc;
+            --base-300: #e2e8f0;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            color: var(--neutral);
+            overflow-x: hidden;
+        }
+        
+        .serif {
+            font-family: 'Noto Serif SC', serif;
+        }
+        
+        .fixed-toc {
+            position: fixed;
+            left: 2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 280px;
+            max-height: 70vh;
+            overflow-y: auto;
+            z-index: 40;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--base-300);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .main-content {
+            margin-left: 320px;
+            max-width: 900px;
+        }
+        
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+            align-items: center;
+            min-height: 60vh;
+        }
+        
+        .citation {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dotted var(--primary);
+        }
+        
+        .citation:hover {
+            background-color: rgba(30, 64, 175, 0.1);
+            padding: 2px 4px;
+            border-radius: 4px;
+        }
+        
+        /* Mermaid diagram styling */
+        .mermaid-container {
+            display: flex;
+            justify-content: center;
+            min-height: 300px;
+            max-height: 800px;
+            background: #ffffff;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mermaid-container .mermaid {
+            width: 100%;
+            max-width: 100%;
+            height: 100%;
+            cursor: grab;
+            transition: transform 0.3s ease;
+            transform-origin: center center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            touch-action: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        .mermaid-container .mermaid svg {
+            max-width: 100%;
+            height: 100%;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .mermaid-container .mermaid:active {
+            cursor: grabbing;
+        }
+
+        .mermaid-container.zoomed .mermaid {
+            height: 100%;
+            width: 100%;
+            cursor: grab;
+        }
+
+        .mermaid-controls {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            display: flex;
+            gap: 10px;
+            z-index: 20;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 8px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .mermaid-control-btn {
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            padding: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            color: #374151;
+            font-size: 14px;
+            min-width: 36px;
+            height: 36px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mermaid-control-btn:hover {
+            background: #f8fafc;
+            border-color: #3b82f6;
+            color: #3b82f6;
+            transform: translateY(-1px);
+        }
+
+        .mermaid-control-btn:active {
+            transform: scale(0.95);
+        }
+        
+        @media (max-width: 1280px) {
+            .fixed-toc {
+                position: relative;
+                left: 0;
+                top: 0;
+                transform: none;
+                width: 100%;
+                margin-bottom: 2rem;
+            }
+            .main-content {
+                margin-left: 0;
+                max-width: 100%;
+            }
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .mermaid-container {
+                overflow-x: auto;
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .mermaid-control-btn:not(.reset-zoom) {
+                display: none;
+            }
+            .mermaid-controls {
+                top: auto;
+                bottom: 15px;
+                right: 15px;
+            }
+        }
+    </style>
+  <base target="_blank">
+</head>
+
+  <body class="bg-gray-50">
+    <!-- Fixed Table of Contents -->
+    <nav class="fixed-toc">
+      <h3 class="text-lg font-semibold text-gray-800 mb-4 serif">目录导航</h3>
+      <ul class="space-y-2 text-sm">
+        <li>
+          <a href="#overview" class="block py-1 px-2 rounded hover:bg-blue-50 text-blue-600 hover:text-blue-800">病例速览</a>
+        </li>
+        <li>
+          <a href="#timeline" class="block py-1 px-2 rounded hover:bg-blue-50 text-blue-600 hover:text-blue-800">血气时间轴</a>
+        </li>
+        <li>
+          <a href="#mechanisms" class="block py-1 px-2 rounded hover:bg-blue-50 text-blue-600 hover:text-blue-800">病理生理机制</a>
+        </li>
+        <li>
+          <a href="#ag-analysis" class="block py-1 px-2 rounded hover:bg-blue-50 text-blue-600 hover:text-blue-800">阴离子间隙分析</a>
+        </li>
+        <li>
+          <a href="#treatment" class="block py-1 px-2 rounded hover:bg-blue-50 text-blue-600 hover:text-blue-800">治疗策略</a>
+        </li>
+        <li>
+          <a href="#monitoring" class="block py-1 px-2 rounded hover:bg-blue-50 text-blue-600 hover:text-blue-800">监测要点</a>
+        </li>
+        <li>
+          <a href="#conclusion" class="block py-1 px-2 rounded hover:bg-blue-50 text-blue-600 hover:text-blue-800">总结核心</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="main-content px-4 sm:px-8 py-8 sm:py-12">
+      <!-- Hero Section -->
+      <section class="mb-16">
+        <div class="hero-grid">
+          <div>
+            <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-6 serif leading-tight">
+              <em class="text-blue-700">百岁高龄多重病</em>
+              <br/>
+              代谢性-呼吸性双重碱中毒
+              <br/>
+              <span class="text-2xl sm:text-3xl text-gray-600">病例深度解析</span>
+            </h1>
+            <p class="text-base sm:text-lg text-gray-600 leading-relaxed">
+              一个关于百岁老人复杂酸碱失衡的完整临床案例，揭示隐匿失衡背后的病理生理机制与治疗智慧
+            </p>
+          </div>
+          <div class="relative">
+            <img src="https://kimi-web-img.moonshot.cn/img/img1.dxycdn.com/5254cdaa9a6bc0691b486bc71297865698d3a93b.jpg" alt="重症监护室中的老年患者监护设备" class="rounded-2xl shadow-2xl w-full h-80 object-cover" size="large" aspect="wide" style="photo" query="重症监护室老年患者" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent rounded-2xl"></div>
+            <div class="absolute bottom-4 left-4 text-white">
+              <div class="text-3xl font-bold">100</div>
+              <div class="text-sm">岁高龄患者</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Case Overview -->
+      <section id="overview" class="mb-16">
+        <h2 class="text-3xl font-bold mb-8 serif text-gray-900">病例速览与核心问题</h2>
+
+        <div class="grid md:grid-cols-2 gap-8 mb-8">
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-4 text-blue-700">
+              <i class="fas fa-user-md mr-2"></i>患者基本信息
+            </h3>
+            <div class="space-y-3">
+              <div class="flex justify-between">
+                <span class="text-gray-600">姓名</span>
+                <span class="font-medium">余月秀</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-600">年龄</span>
+                <span class="font-medium text-red-600">100岁</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-600">性别</span>
+                <span class="font-medium">女性</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-600">入院日期</span>
+                <span class="font-medium">2025-10-08</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-600">主诉</span>
+                <span class="font-medium">胸闷气促5天</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-4 text-blue-700">
+              <i class="fas fa-heartbeat mr-2"></i>入院生命体征
+            </h3>
+            <div class="space-y-3">
+              <div class="flex justify-between">
+                <span class="text-gray-600">体温</span>
+                <span class="font-medium">36.8℃</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-600">心率</span>
+                <span class="font-medium text-red-600">155次/分</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-600">呼吸</span>
+                <span class="font-medium">18次/分</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-600">血压</span>
+                <span class="font-medium">140/70 mmHg</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-gray-600">SpO₂</span>
+                <span class="font-medium text-green-600">99%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow-lg mb-8">
+          <h3 class="text-2xl font-semibold mb-6 serif text-gray-900">核心既往史</h3>
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="border-l-4 border-red-500 pl-4">
+              <h4 class="font-semibold text-gray-800 mb-2">1年前 脑梗死</h4>
+              <p class="text-gray-600">导致认知障碍，生活完全依赖，增加了吸入性肺炎等并发症风险</p>
+            </div>
+            <div class="border-l-4 border-green-500 pl-4">
+              <h4 class="font-semibold text-gray-800 mb-2">无高血压、糖尿病记录</h4>
+              <p class="text-gray-600">为治疗提供了更灵活的空间</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-8 rounded-xl">
+          <h3 class="text-2xl font-semibold mb-6 serif text-gray-900">入院影像与检验亮点</h3>
+          <div class="grid md:grid-cols-2 gap-8">
+            <div>
+              <h4 class="font-semibold text-blue-700 mb-4">影像学发现</h4>
+              <ul class="space-y-2 text-gray-700">
+                <li><i class="fas fa-heart text-red-500 mr-2"></i>心超：左房扩大，EF 55%，双瓣钙化并轻度反流</li>
+                <li><i class="fas fa-lungs text-blue-500 mr-2"></i>胸部CT：双下肺渗出，双侧胸腔积液，肺不张</li>
+                <li><i class="fas fa-brain text-purple-500 mr-2"></i>头颅CT：多发腔隙灶，左侧额顶叶软化灶</li>
+                <li><i class="fas fa-stomach text-green-500 mr-2"></i>腹部CT：肝、双肾、左侧附件低密度灶</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-semibold text-blue-700 mb-4">关键检验指标</h4>
+              <ul class="space-y-2 text-gray-700">
+                <li><i class="fas fa-flask text-orange-500 mr-2"></i>NT-proBNP：3120 ng/L ↑（心衰证据）</li>
+                <li><i class="fas fa-tint text-blue-500 mr-2"></i>初始血气：pH 7.40，PaCO₂ 36 mmHg，HCO₃⁻ 22.3</li>
+                <li><i class="fas fa-battery-quarter text-red-500 mr-2"></i>电解质：K⁺ 3.4↓，Ca²⁺ 2.01↓，Mg²⁺ 0.58↓</li>
+                <li><i class="fas fa-chart-line text-green-500 mr-2"></i>肝酶：ALT 73↑，AST 58↑</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Timeline Section -->
+      <section id="timeline" class="mb-16">
+        <h2 class="text-3xl font-bold mb-8 serif text-gray-900">血气时间轴与酸碱演变</h2>
+
+        <div class="bg-white p-8 rounded-xl shadow-lg mb-8">
+          <h3 class="text-xl font-semibold mb-6 text-blue-700">酸碱失衡演变时间线</h3>
+          <div class="mermaid-container">
+            <div class="mermaid-controls">
+              <button class="mermaid-control-btn zoom-in" title="放大">
+                <i class="fas fa-search-plus"></i>
+              </button>
+              <button class="mermaid-control-btn zoom-out" title="缩小">
+                <i class="fas fa-search-minus"></i>
+              </button>
+              <button class="mermaid-control-btn reset-zoom" title="重置">
+                <i class="fas fa-expand-arrows-alt"></i>
+              </button>
+              <button class="mermaid-control-btn fullscreen" title="全屏查看">
+                <i class="fas fa-expand"></i>
+              </button>
+            </div>
+            <div class="mermaid">
+              timeline
+              title &#34;酸碱失衡演变过程&#34;
+
+              2025-10-08 : &#34;pH 7.40&#34;
+              : &#34;PaCO₂ 36 mmHg&#34;
+              : &#34;HCO₃⁻ 22.3&#34;
+              : &#34;正常基准&#34;
+
+              2025-10-14 : &#34;pH 7.52&#34;
+              : &#34;PaCO₂ 36 mmHg&#34;
+              : &#34;HCO₃⁻ 29.4&#34;
+              : &#34;失代偿性代谢性碱中毒&#34;
+
+              2025-10-29 : &#34;pH 7.41&#34;
+              : &#34;PaCO₂ 54 mmHg&#34;
+              : &#34;HCO₃⁻ 34.2&#34;
+              : &#34;代谢性碱中毒合并呼吸性酸中毒&#34;
+
+              2025-12-05 : &#34;pH 7.56&#34;
+              : &#34;PaCO₂ 33 mmHg&#34;
+              : &#34;HCO₃⁻ 29.5&#34;
+              : &#34;代谢性-呼吸性双重碱中毒&#34;
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-4 text-blue-700">关键转折点分析</h3>
+            <div class="space-y-4">
+              <div class="border-l-4 border-blue-500 pl-4">
+                <h4 class="font-semibold">10-08 正常假象</h4>
+                <p class="text-sm text-gray-600">&#34;教科书式&#34;正常血气掩盖潜在失衡，代偿能力处于临界状态</p>
+              </div>
+              <div class="border-l-4 border-yellow-500 pl-4">
+                <h4 class="font-semibold">10-14 代碱失代偿</h4>
+                <p class="text-sm text-gray-600">袢利尿剂启动氯丢失，HCO₃⁻重吸收增加，pH显著升高</p>
+              </div>
+              <div class="border-l-4 border-orange-500 pl-4">
+                <h4 class="font-semibold">10-29 双重失衡</h4>
+                <p class="text-sm text-gray-600">慢性代碱基础上合并急性呼酸，pH看似正常实则风险极高</p>
+              </div>
+              <div class="border-l-4 border-red-500 pl-4">
+                <h4 class="font-semibold">12-05 危险极值</h4>
+                <p class="text-sm text-gray-600">代碱+急性呼碱双重叠加，pH达7.56，猝死风险急剧上升</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-4 text-blue-700">血气数据详表</h3>
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm">
+                <thead class="bg-gray-50">
+                  <tr>
+                    <th class="px-4 py-2 text-left">日期</th>
+                    <th class="px-4 py-2 text-center">pH</th>
+                    <th class="px-4 py-2 text-center">PaCO₂</th>
+                    <th class="px-4 py-2 text-center">HCO₃⁻</th>
+                    <th class="px-4 py-2 text-center">BE</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200">
+                  <tr>
+                    <td class="px-4 py-2">10-08</td>
+                    <td class="px-4 py-2 text-center">7.40</td>
+                    <td class="px-4 py-2 text-center">36</td>
+                    <td class="px-4 py-2 text-center">22.3</td>
+                    <td class="px-4 py-2 text-center">-2.1</td>
+                  </tr>
+                  <tr class="bg-yellow-50">
+                    <td class="px-4 py-2">10-14</td>
+                    <td class="px-4 py-2 text-center font-semibold text-yellow-700">7.52</td>
+                    <td class="px-4 py-2 text-center">36</td>
+                    <td class="px-4 py-2 text-center font-semibold text-yellow-700">29.4</td>
+                    <td class="px-4 py-2 text-center font-semibold text-yellow-700">+6.4</td>
+                  </tr>
+                  <tr class="bg-orange-50">
+                    <td class="px-4 py-2">10-29</td>
+                    <td class="px-4 py-2 text-center">7.41</td>
+                    <td class="px-4 py-2 text-center font-semibold text-orange-700">54</td>
+                    <td class="px-4 py-2 text-center font-semibold text-orange-700">34.2</td>
+                    <td class="px-4 py-2 text-center font-semibold text-orange-700">+7.6</td>
+                  </tr>
+                  <tr class="bg-red-50">
+                    <td class="px-4 py-2">12-05</td>
+                    <td class="px-4 py-2 text-center font-bold text-red-700">7.56</td>
+                    <td class="px-4 py-2 text-center font-semibold text-red-700">33</td>
+                    <td class="px-4 py-2 text-center font-semibold text-red-700">29.5</td>
+                    <td class="px-4 py-2 text-center font-semibold text-red-700">+7.1</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mechanisms Section -->
+      <section id="mechanisms" class="mb-16">
+        <h2 class="text-3xl font-bold mb-8 serif text-gray-900">病理生理机制深度解析</h2>
+
+        <div class="bg-white p-8 rounded-xl shadow-lg mb-8">
+          <h3 class="text-2xl font-semibold mb-6 text-blue-700">代谢性碱中毒的启动与维持机制</h3>
+          <div class="mermaid-container">
+            <div class="mermaid-controls">
+              <button class="mermaid-control-btn zoom-in" title="放大">
+                <i class="fas fa-search-plus"></i>
+              </button>
+              <button class="mermaid-control-btn zoom-out" title="缩小">
+                <i class="fas fa-search-minus"></i>
+              </button>
+              <button class="mermaid-control-btn reset-zoom" title="重置">
+                <i class="fas fa-expand-arrows-alt"></i>
+              </button>
+              <button class="mermaid-control-btn fullscreen" title="全屏查看">
+                <i class="fas fa-expand"></i>
+              </button>
+            </div>
+            <div class="mermaid">
+              graph TD
+              A[&#34;袢利尿剂使用&#34;] --&gt; B[&#34;NKCC2抑制&#34;]
+              B --&gt; C[&#34;Na⁺K⁺Cl⁻重吸收↓&#34;]
+              C --&gt; D[&#34;尿Cl⁻丢失50-100mmol/次&#34;]
+              C --&gt; E[&#34;容量收缩&#34;]
+              E --&gt; F[&#34;RAAS激活&#34;]
+              F --&gt; G[&#34;醛固酮↑&#34;]
+              G --&gt; H[&#34;肾小管H⁺分泌↑&#34;]
+              G --&gt; I[&#34;HCO₃⁻重吸收↑&#34;]
+              D --&gt; J[&#34;低氯血症&#34;]
+              J --&gt; K[&#34;肾脏代偿性HCO₃⁻重吸收&#34;]
+              H --&gt; L[&#34;代谢性碱中毒维持&#34;]
+              I --&gt; L
+              K --&gt; L
+              E --&gt; M[&#34;低钾血症&#34;]
+              M --&gt; N[&#34;H⁺进入细胞&#34;]
+              M --&gt; O[&#34;肾脏NH₄⁺生成↑&#34;]
+              N --&gt; P[&#34;细胞外碱中毒&#34;]
+              O --&gt; Q[&#34;新HCO₃⁻生成&#34;]
+              P --&gt; R[&#34;碱中毒锁死&#34;]
+              Q --&gt; R
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 mb-8">
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-4 text-blue-700">
+              <i class="fas fa-pills mr-2"></i>袢利尿剂的作用机制
+            </h3>
+            <div class="space-y-4">
+              <div class="bg-blue-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-blue-800 mb-2">作用靶点</h4>
+                <p class="text-sm text-blue-700">肾小管髓袢升支粗段的Na⁺-K⁺-2Cl⁻协同转运蛋白（NKCC2）<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10947768/" class="citation">[217]</a>
+                </p>
+              </div>
+              <div class="bg-yellow-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-yellow-800 mb-2">作用效果</h4>
+                <p class="text-sm text-yellow-700">抑制重吸收→大量Cl⁻随尿液丢失（50-100mmol/次）→低氯血症</p>
+              </div>
+              <div class="bg-red-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-red-800 mb-2">连锁反应</h4>
+                <p class="text-sm text-red-700">容量收缩→RAAS激活→醛固酮↑→H⁺分泌↑→代谢性碱中毒</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-4 text-blue-700">
+              <i class="fas fa-lock mr-2"></i>低钾低镁的&#34;锁死&#34;机制
+            </h3>
+            <div class="space-y-4">
+              <div class="bg-purple-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-purple-800 mb-2">低钾效应</h4>
+                <p class="text-sm text-purple-700">细胞内外K⁺-H⁺交换，肾脏NH₄⁺生成增加，新HCO₃⁻生成</p>
+              </div>
+              <div class="bg-indigo-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-indigo-800 mb-2">低镁加剧</h4>
+                <p class="text-sm text-indigo-700">抑制Na⁺-K⁺-ATP酶活性，K⁺难以进入细胞，低钾难以纠正</p>
+              </div>
+              <div class="bg-gray-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-gray-800 mb-2">恶性循环</h4>
+                <p class="text-sm text-gray-700">低钾→碱中毒→低钾更难纠正→&#34;锁死&#34;代谢性碱中毒</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gradient-to-r from-red-50 to-pink-50 p-8 rounded-xl">
+          <h3 class="text-2xl font-semibold mb-6 serif text-gray-900">双重碱中毒的叠加效应</h3>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <h4 class="font-semibold text-red-700 mb-3">12-05危险极值</h4>
+              <div class="space-y-2 text-sm">
+                <div class="flex justify-between">
+                  <span>pH</span>
+                  <span class="font-bold text-red-600">7.56</span>
+                </div>
+                <div class="flex justify-between">
+                  <span>PaCO₂</span>
+                  <span class="font-bold text-red-600">33 mmHg</span>
+                </div>
+                <div class="flex justify-between">
+                  <span>HCO₃⁻</span>
+                  <span class="font-bold text-red-600">29.5</span>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <h4 class="font-semibold text-orange-700 mb-3">叠加机制</h4>
+              <ul class="text-sm space-y-2">
+                <li><i class="fas fa-arrow-up text-red-500 mr-1"></i>代谢性碱中毒：HCO₃⁻↑</li>
+                <li><i class="fas fa-arrow-down text-blue-500 mr-1"></i>呼吸性碱中毒：PaCO₂↓</li>
+                <li><i class="fas fa-times text-purple-500 mr-1"></i>协同效应：pH急剧升高</li>
+              </ul>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <h4 class="font-semibold text-purple-700 mb-3">临床后果</h4>
+              <ul class="text-sm space-y-1">
+                <li>• 氧解离曲线左移</li>
+                <li>• 组织缺氧加重</li>
+                <li>• 低钾、低钙血症</li>
+                <li>• 恶性心律失常风险↑</li>
+                <li>• 猝死风险极高</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AG Analysis Section -->
+      <section id="ag-analysis" class="mb-16">
+        <h2 class="text-3xl font-bold mb-8 serif text-gray-900">隐匿失衡：阴离子间隙（AG）的深层洞察</h2>
+
+        <div class="bg-white p-8 rounded-xl shadow-lg mb-8">
+          <h3 class="text-2xl font-semibold mb-6 text-blue-700">AG计算与校正：揭示隐匿真相</h3>
+          <div class="grid md:grid-cols-2 gap-8">
+            <div class="space-y-6">
+              <div class="bg-blue-50 p-6 rounded-lg">
+                <h4 class="font-semibold text-blue-800 mb-4">AG计算公式</h4>
+                <div class="bg-white p-4 rounded border-2 border-blue-200">
+                  <div class="text-center text-lg font-mono">
+                    AG = [Na⁺] - ([Cl⁻] + [HCO₃⁻])
+                  </div>
+                  <div class="text-center text-sm text-gray-600 mt-2">
+                    正常参考范围：10-20 mmol/L
+                  </div>
+                </div>
+              </div>
+              <div class="bg-yellow-50 p-6 rounded-lg">
+                <h4 class="font-semibold text-yellow-800 mb-4">低白蛋白校正公式</h4>
+                <div class="bg-white p-4 rounded border-2 border-yellow-200">
+                  <div class="text-center text-lg font-mono">
+                    校正AG = 实测AG + 0.25×(40 - 实测白蛋白)
+                  </div>
+                  <div class="text-center text-sm text-gray-600 mt-2">
+                    白蛋白每降低1g/L，AG低估0.25mmol/L
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="space-y-6">
+              <div class="bg-green-50 p-6 rounded-lg">
+                <h4 class="font-semibold text-green-800 mb-4">11-19实例计算</h4>
+                <div class="space-y-2 text-sm">
+                  <div class="flex justify-between">
+                    <span>实测白蛋白</span>
+                    <span class="font-mono">33.5 g/L</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span>实测AG</span>
+                    <span class="font-mono">17 mmol/L</span>
+                  </div>
+                  <hr class="my-2"/>
+                  <div class="flex justify-between font-semibold">
+                    <span>校正后AG</span>
+                    <span class="font-mono text-green-700">18.6 mmol/L</span>
+                  </div>
+                  <div class="text-xs text-gray-600 mt-2">
+                    计算：17 + 0.25×(40-33.5) = 18.6
+                  </div>
+                </div>
+              </div>
+              <div class="bg-red-50 p-6 rounded-lg">
+                <h4 class="font-semibold text-red-800 mb-2">临床意义</h4>
+                <p class="text-sm text-red-700">校正AG 18.6 &gt; 正常上限，证实存在<strong>高AG代谢性酸中毒</strong>，揭示了三重酸碱失衡的复杂状态</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 mb-8">
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-4 text-blue-700">
+              <i class="fas fa-search-plus mr-2"></i>高AG的临床意义
+            </h3>
+            <div class="space-y-4">
+              <div class="border-l-4 border-orange-500 pl-4">
+                <h4 class="font-semibold text-orange-800">隐匿性酸中毒</h4>
+                <p class="text-sm text-orange-700">被同时存在的碱中毒&#34;掩盖&#34;，pH看似正常或偏高，实则存在严重产酸过程</p>
+              </div>
+              <div class="border-l-4 border-purple-500 pl-4">
+                <h4 class="font-semibold text-purple-800">三重酸碱失衡</h4>
+                <p class="text-sm text-purple-700">代碱 + 呼碱 + 高AG酸中毒，三种力量相互抵消，增加诊断复杂性</p>
+              </div>
+              <div class="border-l-4 border-red-500 pl-4">
+                <h4 class="font-semibold text-red-800">危险信号</h4>
+                <p class="text-sm text-red-700">提示新发严重病理过程，需优先排查处理</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-4 text-blue-700">
+              <i class="fas fa-exclamation-triangle mr-2"></i>高AG的可能病因
+            </h3>
+            <div class="space-y-4">
+              <div class="bg-gray-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-gray-800 mb-2">
+                  <i class="fas fa-heart-pulse text-red-500 mr-2"></i>灌注不足
+                </h4>
+                <p class="text-sm text-gray-700">组织缺氧→乳酸生成↑→乳酸酸中毒（心功能不全、容量不足）</p>
+              </div>
+              <div class="bg-gray-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-gray-800 mb-2">
+                  <i class="fas fa-virus text-orange-500 mr-2"></i>感染
+                </h4>
+                <p class="text-sm text-gray-700">全身炎症反应→微循环障碍→乳酸↑（肺部感染控制不佳）</p>
+              </div>
+              <div class="bg-gray-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-gray-800 mb-2">
+                  <i class="fas fa-kidneys text-blue-500 mr-2"></i>肾功能恶化
+                </h4>
+                <p class="text-sm text-gray-700">酸性代谢产物排泄障碍→酸中毒（双肾低密度灶）</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Treatment Section -->
+      <section id="treatment" class="mb-16">
+        <h2 class="text-3xl font-bold mb-8 serif text-gray-900">治疗策略与阶梯管理</h2>
+
+        <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-8 rounded-xl mb-8">
+          <h3 class="text-2xl font-semibold mb-6 serif text-gray-900">三重评估算法：容量-氯-钾</h3>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-center mb-4">
+                <i class="fas fa-tint text-blue-500 text-3xl"></i>
+              </div>
+              <h4 class="font-semibold text-blue-700 text-center mb-3">容量评估</h4>
+              <div class="space-y-2 text-sm">
+                <div class="bg-red-50 p-2 rounded">
+                  <strong>矛盾表现：</strong>水肿型脱水
+                </div>
+                <div class="text-gray-700">
+                  • NT-proBNP 3120 ↑
+                  <br/>
+                  • 下肢水肿
+                  <br/>
+                  • 但尿Cl⁻&lt;15&lt; /td&gt;
+                    <br/>
+                    • 有效动脉血容量不足
+                </div>
+              </div>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-center mb-4">
+                <i class="fas fa-atom text-green-500 text-3xl"></i>
+              </div>
+              <h4 class="font-semibold text-green-700 text-center mb-3">氯缺口计算</h4>
+              <div class="space-y-2 text-sm">
+                <div class="bg-green-50 p-2 rounded">
+                  <strong>计算公式：</strong>
+                  <br/>
+                  缺氯 = 0.2×体重×(98-实测Cl⁻)
+                </div>
+                <div class="text-gray-700">
+                  示例（50kg）：
+                  <br/>
+                  缺氯 = 0.2×50×7 = 70mmol
+                  <br/>
+                  总需量 ≈ 140mmol
+                  <br/>
+                  1L生理盐水可覆盖
+                </div>
+              </div>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-center mb-4">
+                <i class="fas fa-battery-three-quarters text-purple-500 text-3xl"></i>
+              </div>
+              <h4 class="font-semibold text-purple-700 text-center mb-3">钾缺乏评估</h4>
+              <div class="space-y-2 text-sm">
+                <div class="bg-purple-50 p-2 rounded">
+                  <strong>血钾3.4：</strong>总缺钾&gt;200&lt; /td&gt;
+                </div>
+                <div class="text-gray-700">
+                  • 碱中毒促使K⁺内移
+                  <br/>
+                  • 肾小管排K⁺增加
+                  <br/>
+                  • 目标血K⁺≥4.0
+                  <br/>
+                  • 口服+静脉双通道
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow-lg mb-8">
+          <h3 class="text-2xl font-semibold mb-6 text-blue-700">阶梯治疗方案</h3>
+          <div class="space-y-6">
+            <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-r-lg">
+              <h4 class="font-semibold text-blue-800 mb-3">
+                <i class="fas fa-star text-yellow-500 mr-2"></i>一线治疗：生理盐水滴定
+              </h4>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <h5 class="font-medium text-blue-700 mb-2">指征</h5>
+                  <ul class="text-sm text-blue-600 space-y-1">
+                    <li>• 尿Cl⁻&lt;15&lt; /li&gt;
+                    </li><li>• 氯反应性代碱</li>
+                    <li>• 容量可耐受</li>
+                  </ul>
+                </div>
+                <div>
+                  <h5 class="font-medium text-blue-700 mb-2">实施要点</h5>
+                  <ul class="text-sm text-blue-600 space-y-1">
+                    <li>• 起始50-100 ml/h</li>
+                    <li>• 监测CVP/肺部啰音</li>
+                    <li>• &#34;边补边评&#34;策略</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-yellow-50 border-l-4 border-yellow-500 p-6 rounded-r-lg">
+              <h4 class="font-semibold text-yellow-800 mb-3">
+                <i class="fas fa-pills text-green-500 mr-2"></i>二线治疗：乙酰唑胺
+              </h4>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <h5 class="font-medium text-yellow-700 mb-2">指征</h5>
+                  <ul class="text-sm text-yellow-600 space-y-1">
+                    <li>• pH&gt;7.50&lt; /li&gt;
+                    </li><li>• 容量负荷过重</li>
+                    <li>• 补液禁忌</li>
+                  </ul>
+                </div>
+                <div>
+                  <h5 class="font-medium text-yellow-700 mb-2">使用方法</h5>
+                  <ul class="text-sm text-yellow-600 space-y-1">
+                    <li>• 62.5-125 mg 口服</li>
+                    <li>• qd-bid，短程3-5天</li>
+                    <li>• 同步补钾补钠</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-red-50 border-l-4 border-red-500 p-6 rounded-r-lg">
+              <h4 class="font-semibold text-red-800 mb-3">
+                <i class="fas fa-exclamation-triangle text-red-500 mr-2"></i>极危重治疗：盐酸精氨酸
+              </h4>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                  <h5 class="font-medium text-red-700 mb-2">指征</h5>
+                  <ul class="text-sm text-red-600 space-y-1">
+                    <li>• pH&gt;7.60&lt; /li&gt;
+                    </li><li>• 恶性心律失常</li>
+                    <li>• 无法耐受扩容</li>
+                  </ul>
+                </div>
+                <div>
+                  <h5 class="font-medium text-red-700 mb-2">使用方法</h5>
+                  <ul class="text-sm text-red-600 space-y-1">
+                    <li>• ICU中心静脉</li>
+                    <li>• 10-20g稀释后慢泵</li>
+                    <li>• 每2h血气监测</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gradient-to-r from-green-50 to-teal-50 p-8 rounded-xl">
+          <h3 class="text-2xl font-semibold mb-6 serif text-gray-900">呼吸性碱中毒的急性处理</h3>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-center mb-4">
+                <i class="fas fa-syringe text-blue-500 text-3xl"></i>
+              </div>
+              <h4 class="font-semibold text-blue-700 text-center mb-3">镇痛镇静</h4>
+              <p class="text-sm text-gray-700 text-center">右美托咪定浅镇静，控制疼痛焦虑，允许性高碳酸血症</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-center mb-4">
+                <i class="fas fa-virus-slash text-orange-500 text-3xl"></i>
+              </div>
+              <h4 class="font-semibold text-orange-700 text-center mb-3">控制感染源</h4>
+              <p class="text-sm text-gray-700 text-center">积极抗感染，清除感染灶，控制全身炎症反应</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-center mb-4">
+                <i class="fas fa-chart-line text-green-500 text-3xl"></i>
+              </div>
+              <h4 class="font-semibold text-green-700 text-center mb-3">PaCO₂目标</h4>
+              <p class="text-sm text-gray-700 text-center">PaCO₂回升5mmHg，pH下降0.04，脱离猝死危险区</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Monitoring Section -->
+      <section id="monitoring" class="mb-16">
+        <h2 class="text-3xl font-bold mb-8 serif text-gray-900">监测与复盘要点</h2>
+
+        <div class="grid md:grid-cols-2 gap-8 mb-8">
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-4 text-blue-700">
+              <i class="fas fa-chart-line mr-2"></i>血气与电解质监测
+            </h3>
+            <div class="space-y-4">
+              <div class="bg-blue-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-blue-800 mb-2">血气监测频率</h4>
+                <p class="text-sm text-blue-700">每日/每12h监测：pH、PaCO₂、HCO₃⁻、BE、乳酸</p>
+              </div>
+              <div class="bg-green-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-green-800 mb-2">电解质监测</h4>
+                <p class="text-sm text-green-700">每日至少1次：K⁺、Na⁺、Cl⁻、Ca²⁺、Mg²⁺，补钾期间增加频率</p>
+              </div>
+              <div class="bg-yellow-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-yellow-800 mb-2">尿氯监测</h4>
+                <p class="text-sm text-yellow-700">尽早送检，指导补液策略：&lt;15&lt; /p&gt;
+              </p></div>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold mb-4 text-blue-700">
+              <i class="fas fa-microscope mr-2"></i>感染与容量监测
+            </h3>
+            <div class="space-y-4">
+              <div class="bg-orange-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-orange-800 mb-2">感染监测</h4>
+                <p class="text-sm text-orange-700">PCT、CRP、体温、痰液性状、血培养、影像复查</p>
+              </div>
+              <div class="bg-purple-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-purple-800 mb-2">容量评估</h4>
+                <p class="text-sm text-purple-700">出入量、体重、水肿、NT-proBNP、肺部啰音、CVP</p>
+              </div>
+              <div class="bg-indigo-50 p-4 rounded-lg">
+                <h4 class="font-semibold text-indigo-800 mb-2">镇静镇痛</h4>
+                <p class="text-sm text-indigo-700">RASS评分 -2~0，避免过度镇静导致呼酸</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow-lg">
+          <h3 class="text-2xl font-semibold mb-6 text-blue-700">关键药物医嘱回顾</h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm">
+              <thead class="bg-gray-50">
+                <tr>
+                  <th class="px-4 py-3 text-left">药物类别</th>
+                  <th class="px-4 py-3 text-center">药物名称</th>
+                  <th class="px-4 py-3 text-center">使用时间</th>
+                  <th class="px-4 py-3 text-center">剂量</th>
+                  <th class="px-4 py-3 text-center">临床意义</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-200">
+                <tr class="bg-red-50">
+                  <td class="px-4 py-3 font-semibold text-red-700">袢利尿剂</td>
+                  <td class="px-4 py-3">托拉塞米/布美他尼</td>
+                  <td class="px-4 py-3 text-center">10-08起17天</td>
+                  <td class="px-4 py-3 text-center">10mg→1mg iv qd</td>
+                  <td class="px-4 py-3 text-center text-red-600">代碱始动因素</td>
+                </tr>
+                <tr class="bg-blue-50">
+                  <td class="px-4 py-3 font-semibold text-blue-700">抗感染</td>
+                  <td class="px-4 py-3">美罗培南+利奈唑胺</td>
+                  <td class="px-4 py-3 text-center">10-15起</td>
+                  <td class="px-4 py-3 text-center">0.5g q8h</td>
+                  <td class="px-4 py-3 text-center text-blue-600">控制呼碱诱因</td>
+                </tr>
+                <tr class="bg-purple-50">
+                  <td class="px-4 py-3 font-semibold text-purple-700">心功能</td>
+                  <td class="px-4 py-3">地高辛/美托洛尔</td>
+                  <td class="px-4 py-3 text-center">10-08起</td>
+                  <td class="px-4 py-3 text-center">0.125mg qd</td>
+                  <td class="px-4 py-3 text-center text-purple-600">室率控制</td>
+                </tr>
+                <tr class="bg-green-50">
+                  <td class="px-4 py-3 font-semibold text-green-700">支持治疗</td>
+                  <td class="px-4 py-3">人血白蛋白</td>
+                  <td class="px-4 py-3 text-center">10-10起</td>
+                  <td class="px-4 py-3 text-center">50ml qd</td>
+                  <td class="px-4 py-3 text-center text-green-600">低蛋白支持</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Conclusion Section -->
+      <section id="conclusion" class="mb-16">
+        <h2 class="text-3xl font-bold mb-8 serif text-gray-900">总结与核心要点</h2>
+
+        <div class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white p-8 rounded-xl mb-8">
+          <h3 class="text-2xl font-semibold mb-4 serif">病例核心总结</h3>
+          <p class="text-lg leading-relaxed">
+            本病例展示了一位百岁高龄、多重共病患者，在袢利尿剂、感染、疼痛等多种因素作用下，经历了从正常到失代偿性代谢性碱中毒，再到合并呼吸性酸中毒，最终演变为极度危险的代谢性-呼吸性双重碱中毒的复杂病理过程。同时，通过阴离子间隙的分析，揭示了其背后隐藏的高AG代谢性酸中毒，构成了更为复杂的三重酸碱失衡。
+          </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow-lg mb-8">
+          <h3 class="text-2xl font-semibold mb-6 text-blue-700">治疗铁律</h3>
+          <div class="grid md:grid-cols-5 gap-4">
+            <div class="bg-blue-50 p-4 rounded-lg text-center">
+              <i class="fas fa-tint text-blue-500 text-2xl mb-2"></i>
+              <h4 class="font-semibold text-blue-800">先补氯</h4>
+              <p class="text-xs text-blue-600">生理盐水滴定</p>
+            </div>
+            <div class="bg-green-50 p-4 rounded-lg text-center">
+              <i class="fas fa-battery-three-quarters text-green-500 text-2xl mb-2"></i>
+              <h4 class="font-semibold text-green-800">同步补钾补镁</h4>
+              <p class="text-xs text-green-600">打破锁死机制</p>
+            </div>
+            <div class="bg-orange-50 p-4 rounded-lg text-center">
+              <i class="fas fa-virus-slash text-orange-500 text-2xl mb-2"></i>
+              <h4 class="font-semibold text-orange-800">控制感染</h4>
+              <p class="text-xs text-orange-600">处理呼碱诱因</p>
+            </div>
+            <div class="bg-yellow-50 p-4 rounded-lg text-center">
+              <i class="fas fa-pills text-yellow-600 text-2xl mb-2"></i>
+              <h4 class="font-semibold text-yellow-800">慎用药物</h4>
+              <p class="text-xs text-yellow-600">阶梯治疗原则</p>
+            </div>
+            <div class="bg-purple-50 p-4 rounded-lg text-center">
+              <i class="fas fa-chart-line text-purple-500 text-2xl mb-2"></i>
+              <h4 class="font-semibold text-purple-800">全程监测</h4>
+              <p class="text-xs text-purple-600">动态评估调整</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-gradient-to-r from-gray-50 to-blue-50 p-8 rounded-xl">
+          <h3 class="text-2xl font-semibold mb-6 serif text-gray-900">老年患者酸碱失衡管理要点</h3>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-center mb-4">
+                <i class="fas fa-user-clock text-blue-500 text-3xl"></i>
+              </div>
+              <h4 class="font-semibold text-blue-700 text-center mb-3">个体化原则</h4>
+              <p class="text-sm text-gray-700 text-center">考虑高龄生理特点，病理反应不典型，代偿能力有限</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-center mb-4">
+                <i class="fas fa-balance-scale text-green-500 text-3xl"></i>
+              </div>
+              <h4 class="font-semibold text-green-700 text-center mb-3">精细化原则</h4>
+              <p class="text-sm text-gray-700 text-center">权衡利弊，谨慎用药，密切监测，保障安全</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-center mb-4">
+                <i class="fas fa-stairs text-purple-500 text-3xl"></i>
+              </div>
+              <h4 class="font-semibold text-purple-700 text-center mb-3">阶梯化原则</h4>
+              <p class="text-sm text-gray-700 text-center">由简到繁，循序渐进，避免过度治疗</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 text-center">
+          <div class="bg-white p-6 rounded-xl shadow-lg inline-block">
+            <div class="text-2xl font-bold text-blue-700 mb-2">一句话核心</div>
+            <div class="text-lg text-gray-700 italic">
+              &#34;百岁代碱 = 袢利尿剂丢氯启动 + 低氯低钾锁死 + 感染/疼痛致急性呼碱叠加；
+              <br/>
+              治疗铁律：先补氯、同步补钾补镁、控制感染、慎用乙酰唑胺、极危用精氨酸——全程&#39;边补边评&#39;，让100岁的pH安全落地。&#34;
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Citations -->
+      <section class="bg-gray-50 p-8 rounded-xl">
+        <h3 class="text-xl font-semibold mb-6 text-gray-800">参考文献</h3>
+        <div class="space-y-2 text-sm text-gray-600">
+          <div><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10947768/" class="citation">[217]</a>
+            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10947768/" class="text-blue-600 hover:underline">PMC Article on Metabolic Alkalosis Mechanisms</a>
+          </div>
+          <div><a href="https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/metabolic-alkalosis" class="citation">[218]</a>
+            <a href="https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/metabolic-alkalosis" class="text-blue-600 hover:underline">ScienceDirect - Metabolic Alkalosis Topics</a>
+          </div>
+          <div><a href="http://chest.dxy.cn/article/624777" class="citation">[142]</a>
+            <a href="http://chest.dxy.cn/article/624777" class="text-blue-600 hover:underline">丁香园 - 乙酰唑胺在酸碱平衡中的应用</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script>
+        // Initialize Mermaid
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                primaryColor: '#1e40af',
+                primaryTextColor: '#1f2937',
+                primaryBorderColor: '#374151',
+                lineColor: '#6b7280',
+                secondaryColor: '#f8fafc',
+                tertiaryColor: '#e2e8f0',
+                background: '#ffffff',
+                mainBkg: '#ffffff',
+                secondBkg: '#f8fafc',
+                tertiaryBkg: '#e2e8f0',
+                // Enhanced contrast settings
+                cScale0: '#1e40af',
+                cScale1: '#dc2626', 
+                cScale2: '#059669',
+                cScale3: '#d97706',
+                cScale4: '#7c3aed',
+                // Text colors for better contrast
+                taskTextColor: '#1f2937',
+                taskTextOutsideColor: '#1f2937',
+                activeTaskTextColor: '#ffffff',
+                gridColor: '#e5e7eb',
+                section0: '#f8fafc',
+                section1: '#fef2f2',
+                section2: '#f0fdf4',
+                section3: '#fffbeb'
+            },
+            flowchart: {
+                useMaxWidth: true,
+                htmlLabels: true,
+                curve: 'basis',
+                padding: 20
+            },
+            timeline: {
+                useMaxWidth: true,
+                padding: 20
+            },
+            fontSize: 14,
+            fontFamily: 'Inter, sans-serif'
+        });
+
+        // Initialize Mermaid Controls for zoom and pan
+        function initializeMermaidControls() {
+            const containers = document.querySelectorAll('.mermaid-container');
+
+            containers.forEach(container => {
+            const mermaidElement = container.querySelector('.mermaid');
+            let scale = 1;
+            let isDragging = false;
+            let startX, startY, translateX = 0, translateY = 0;
+
+            // 触摸相关状态
+            let isTouch = false;
+            let touchStartTime = 0;
+            let initialDistance = 0;
+            let initialScale = 1;
+            let isPinching = false;
+
+            // Zoom controls
+            const zoomInBtn = container.querySelector('.zoom-in');
+            const zoomOutBtn = container.querySelector('.zoom-out');
+            const resetBtn = container.querySelector('.reset-zoom');
+            const fullscreenBtn = container.querySelector('.fullscreen');
+
+            function updateTransform() {
+                mermaidElement.style.transform = `translate(${translateX}px, ${translateY}px) scale(${scale})`;
+
+                if (scale > 1) {
+                container.classList.add('zoomed');
+                } else {
+                container.classList.remove('zoomed');
+                }
+
+                mermaidElement.style.cursor = isDragging ? 'grabbing' : 'grab';
+            }
+
+            if (zoomInBtn) {
+                zoomInBtn.addEventListener('click', () => {
+                scale = Math.min(scale * 1.25, 4);
+                updateTransform();
+                });
+            }
+
+            if (zoomOutBtn) {
+                zoomOutBtn.addEventListener('click', () => {
+                scale = Math.max(scale / 1.25, 0.3);
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+                updateTransform();
+                });
+            }
+
+            if (resetBtn) {
+                resetBtn.addEventListener('click', () => {
+                scale = 1;
+                translateX = 0;
+                translateY = 0;
+                updateTransform();
+                });
+            }
+
+            if (fullscreenBtn) {
+                fullscreenBtn.addEventListener('click', () => {
+                if (container.requestFullscreen) {
+                    container.requestFullscreen();
+                } else if (container.webkitRequestFullscreen) {
+                    container.webkitRequestFullscreen();
+                } else if (container.msRequestFullscreen) {
+                    container.msRequestFullscreen();
+                }
+                });
+            }
+
+            // Mouse Events
+            mermaidElement.addEventListener('mousedown', (e) => {
+                if (isTouch) return; // 如果是触摸设备，忽略鼠标事件
+
+                isDragging = true;
+                startX = e.clientX - translateX;
+                startY = e.clientY - translateY;
+                mermaidElement.style.cursor = 'grabbing';
+                updateTransform();
+                e.preventDefault();
+            });
+
+            document.addEventListener('mousemove', (e) => {
+                if (isDragging && !isTouch) {
+                translateX = e.clientX - startX;
+                translateY = e.clientY - startY;
+                updateTransform();
+                }
+            });
+
+            document.addEventListener('mouseup', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+            document.addEventListener('mouseleave', () => {
+                if (isDragging && !isTouch) {
+                isDragging = false;
+                mermaidElement.style.cursor = 'grab';
+                updateTransform();
+                }
+            });
+
+            // 获取两点之间的距离
+            function getTouchDistance(touch1, touch2) {
+                return Math.hypot(
+                touch2.clientX - touch1.clientX,
+                touch2.clientY - touch1.clientY
+                );
+            }
+
+            // Touch Events - 触摸事件处理
+            mermaidElement.addEventListener('touchstart', (e) => {
+                isTouch = true;
+                touchStartTime = Date.now();
+
+                if (e.touches.length === 1) {
+                // 单指拖动
+                isPinching = false;
+                isDragging = true;
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+
+                } else if (e.touches.length === 2) {
+                // 双指缩放
+                isPinching = true;
+                isDragging = false;
+
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                initialDistance = getTouchDistance(touch1, touch2);
+                initialScale = scale;
+                }
+
+                e.preventDefault();
+            }, { passive: false });
+
+            mermaidElement.addEventListener('touchmove', (e) => {
+                if (e.touches.length === 1 && isDragging && !isPinching) {
+                // 单指拖动
+                const touch = e.touches[0];
+                translateX = touch.clientX - startX;
+                translateY = touch.clientY - startY;
+                updateTransform();
+
+                } else if (e.touches.length === 2 && isPinching) {
+                // 双指缩放
+                const touch1 = e.touches[0];
+                const touch2 = e.touches[1];
+                const currentDistance = getTouchDistance(touch1, touch2);
+
+                if (initialDistance > 0) {
+                    const newScale = Math.min(Math.max(
+                    initialScale * (currentDistance / initialDistance),
+                    0.3
+                    ), 4);
+                    scale = newScale;
+                    updateTransform();
+                }
+                }
+
+                e.preventDefault();
+            }, { passive: false });
+
+            mermaidElement.addEventListener('touchend', (e) => {
+                // 重置状态
+                if (e.touches.length === 0) {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+                // 延迟重置isTouch，避免鼠标事件立即触发
+                setTimeout(() => {
+                    isTouch = false;
+                }, 100);
+                } else if (e.touches.length === 1 && isPinching) {
+                // 从双指变为单指，切换为拖动模式
+                isPinching = false;
+                isDragging = true;
+
+                const touch = e.touches[0];
+                startX = touch.clientX - translateX;
+                startY = touch.clientY - translateY;
+                }
+
+                updateTransform();
+            });
+
+            mermaidElement.addEventListener('touchcancel', (e) => {
+                isDragging = false;
+                isPinching = false;
+                initialDistance = 0;
+
+                setTimeout(() => {
+                isTouch = false;
+                }, 100);
+
+                updateTransform();
+            });
+
+            // Enhanced wheel zoom with better center point handling
+            container.addEventListener('wheel', (e) => {
+                e.preventDefault();
+                const rect = container.getBoundingClientRect();
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+
+                const delta = e.deltaY > 0 ? 0.9 : 1.1;
+                const newScale = Math.min(Math.max(scale * delta, 0.3), 4);
+
+                // Adjust translation to zoom towards center
+                if (newScale !== scale) {
+                const scaleDiff = newScale / scale;
+                translateX = translateX * scaleDiff;
+                translateY = translateY * scaleDiff;
+                scale = newScale;
+
+                if (scale <= 1) {
+                    translateX = 0;
+                    translateY = 0;
+                }
+
+                updateTransform();
+                }
+            });
+
+            // Initialize display
+            updateTransform();
+            });
+        }
+
+        // Initialize mermaid controls when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeMermaidControls();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Highlight active section in TOC
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const tocLinks = document.querySelectorAll('.fixed-toc a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 300) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            tocLinks.forEach(link => {
+                link.classList.remove('bg-blue-100', 'text-blue-800');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('bg-blue-100', 'text-blue-800');
+                }
+            });
+        });
+    </script>
+  
+
+</body></html>
